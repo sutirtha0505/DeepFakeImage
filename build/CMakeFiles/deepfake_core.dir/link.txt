@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdeepfake_core.a CMakeFiles/deepfake_core.dir/core/pipeline.cpp.o CMakeFiles/deepfake_core.dir/features/fft_analyzer.cpp.o CMakeFiles/deepfake_core.dir/features/prnu_extractor.cpp.o CMakeFiles/deepfake_core.dir/features/cfa_analyzer.cpp.o CMakeFiles/deepfake_core.dir/features/noise_analyzer.cpp.o CMakeFiles/deepfake_core.dir/features/jpeg_analyzer.cpp.o CMakeFiles/deepfake_core.dir/models/model_runner.cpp.o CMakeFiles/deepfake_core.dir/fusion/decision_engine.cpp.o CMakeFiles/deepfake_core.dir/utils/image_loader.cpp.o
+/usr/bin/ranlib libdeepfake_core.a

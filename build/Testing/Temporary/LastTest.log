@@ -1,0 +1,138 @@
+Start testing: Apr 09 13:14 IST
+----------------------------------------------------------
+1/9 Testing: test_fft
+1/9 Test: test_fft
+Command: "/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/test_fft"
+Directory: /Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build
+"test_fft" start time: Apr 09 13:14 IST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.35 sec
+----------------------------------------------------------
+Test Passed.
+"test_fft" end time: Apr 09 13:14 IST
+"test_fft" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/9 Testing: test_prnu
+2/9 Test: test_prnu
+Command: "/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/test_prnu"
+Directory: /Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build
+"test_prnu" start time: Apr 09 13:14 IST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"test_prnu" end time: Apr 09 13:14 IST
+"test_prnu" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/9 Testing: test_cfa
+3/9 Test: test_cfa
+Command: "/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/test_cfa"
+Directory: /Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build
+"test_cfa" start time: Apr 09 13:14 IST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"test_cfa" end time: Apr 09 13:14 IST
+"test_cfa" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/9 Testing: test_noise
+4/9 Test: test_noise
+Command: "/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/test_noise"
+Directory: /Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build
+"test_noise" start time: Apr 09 13:14 IST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"test_noise" end time: Apr 09 13:14 IST
+"test_noise" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/9 Testing: test_jpeg
+5/9 Test: test_jpeg
+Command: "/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/test_jpeg"
+Directory: /Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build
+"test_jpeg" start time: Apr 09 13:14 IST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"test_jpeg" end time: Apr 09 13:14 IST
+"test_jpeg" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/9 Testing: test_model_runner
+6/9 Test: test_model_runner
+Command: "/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/test_model_runner"
+Directory: /Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build
+"test_model_runner" start time: Apr 09 13:14 IST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.21 sec
+----------------------------------------------------------
+Test Passed.
+"test_model_runner" end time: Apr 09 13:14 IST
+"test_model_runner" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/9 Testing: test_decision_engine
+7/9 Test: test_decision_engine
+Command: "/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/test_decision_engine"
+Directory: /Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build
+"test_decision_engine" start time: Apr 09 13:14 IST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"test_decision_engine" end time: Apr 09 13:14 IST
+"test_decision_engine" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/9 Testing: test_image_loader
+8/9 Test: test_image_loader
+Command: "/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/test_image_loader"
+Directory: /Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build
+"test_image_loader" start time: Apr 09 13:14 IST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.14 sec
+----------------------------------------------------------
+Test Passed.
+"test_image_loader" end time: Apr 09 13:14 IST
+"test_image_loader" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/9 Testing: test_pipeline
+9/9 Test: test_pipeline
+Command: "/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/test_pipeline"
+Directory: /Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build
+"test_pipeline" start time: Apr 09 13:14 IST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.50 sec
+----------------------------------------------------------
+Test Passed.
+"test_pipeline" end time: Apr 09 13:14 IST
+"test_pipeline" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 09 13:14 IST

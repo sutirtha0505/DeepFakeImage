@@ -1,0 +1,14 @@
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/deepfake_core.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/deepfake_detector.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/test_fft.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/test_prnu.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/test_cfa.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/test_noise.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/test_jpeg.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/test_model_runner.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/test_decision_engine.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/test_image_loader.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/test_pipeline.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/test.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/edit_cache.dir
+/Volumes/Crucial_NVME_M.2/Research/DeepFakeImage/build/CMakeFiles/rebuild_cache.dir

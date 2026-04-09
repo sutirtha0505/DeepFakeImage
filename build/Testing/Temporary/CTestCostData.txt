@@ -1,0 +1,10 @@
+test_fft 5 0.0706437
+test_prnu 5 0.0334615
+test_cfa 2 0.0909712
+test_noise 3 0.0641057
+test_jpeg 3 0.0564622
+test_model_runner 3 0.0699229
+test_decision_engine 3 0.0433881
+test_image_loader 3 0.0461258
+test_pipeline 3 0.167539
+---
